@@ -1,20 +1,20 @@
 cask "creelbox" do
-  version "1.0.0"
+  version "1.0.1"
 
   on_arm do
-    sha256 "d1f0c9ecfd9845994393ac4dc0dfab372d319718ce4eb6e0e66f2d5e72b83cf0"
-    url "https://github.com/MFayizE/Creelbox/releases/download/v#{version}/Creelbox-mac-arm64.dmg"
+    sha256 "9920e87f0a5959ba6ee2dfd6535a9d9ba3dcbd083aa58b04c4f06a0111264658"
+    url "https://github.com/MFayizE/creelbox/releases/download/v#{version}/Creelbox-mac-arm64.dmg"
   end
   on_intel do
-    sha256 "bd1a22da5239c2bab823c4e33067e7698930031abe2916e0fbcb4b4c74501627"
-    url "https://github.com/MFayizE/Creelbox/releases/download/v#{version}/Creelbox-mac-x64.dmg"
+    sha256 "f42a61624ee9d8c8670c635f61174409fe2259b48ed5b79f6e2187721bd3308d"
+    url "https://github.com/MFayizE/creelbox/releases/download/v#{version}/Creelbox-mac-x64.dmg"
   end
 
   name "Creelbox"
   desc "Video and audio downloader for YouTube and 2000+ other sites"
-  homepage "https://github.com/MFayizE/Creelbox"
+  homepage "https://github.com/MFayizE/creelbox"
 
-  # Electron 44 requires macOS 13; refuse the install on older
+  # Electron 45 requires macOS 13; refuse the install on older
   # systems instead of shipping an app that cannot launch. A bare
   # symbol is a minimum; the ">= :x" string form is deprecated.
   depends_on macos: :ventura
@@ -34,7 +34,7 @@ cask "creelbox" do
   end
 
   zap trash: [
-    "~/Library/Application Support/Creelbox",
+    "~/Library/Application Support/creelbox",
     "~/Library/Preferences/com.creelbox.app.plist",
     "~/Library/Logs/Creelbox",
   ]

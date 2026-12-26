@@ -1,12 +1,12 @@
 cask "creelbox" do
-  version "1.0.1"
+  version "1.0.2"
 
   on_arm do
-    sha256 "9920e87f0a5959ba6ee2dfd6535a9d9ba3dcbd083aa58b04c4f06a0111264658"
+    sha256 "a4445dbd8f64540ae4773a53dc1eb16fe6494b02631c6d5d36883889f2be5aa1"
     url "https://github.com/MFayizE/creelbox/releases/download/v#{version}/Creelbox-mac-arm64.dmg"
   end
   on_intel do
-    sha256 "f42a61624ee9d8c8670c635f61174409fe2259b48ed5b79f6e2187721bd3308d"
+    sha256 "7acf7dcd694b986d4d71e9e648bde444f5a57b50a42a3020ad7316770d8dd130"
     url "https://github.com/MFayizE/creelbox/releases/download/v#{version}/Creelbox-mac-x64.dmg"
   end
 
